@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/anuptiwari7033/DSA_practice/tree/master/0046-permutations) |
 | [0494-target-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0494-target-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/anuptiwari7033/DSA_practice/tree/master/0733-flood-fill) |
 ## Dynamic Programming
 |  |
@@ -132,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
