@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anuptiwari7033/DSA_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/anuptiwari7033/DSA_practice/tree/master/0046-permutations) |
 | [0494-target-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0494-target-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/anuptiwari7033/DSA_practice/tree/master/0733-flood-fill) |
 ## Dynamic Programming
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/anuptiwari7033/DSA_practice/tree/master/0013-roman-to-integer) |
 | [0126-word-ladder-ii](https://github.com/anuptiwari7033/DSA_practice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/anuptiwari7033/DSA_practice/tree/master/0127-word-ladder) |
+| [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -126,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0585-investments-in-2016](https://github.com/anuptiwari7033/DSA_practice/tree/master/0585-investments-in-2016) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/anuptiwari7033/DSA_practice/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0626-exchange-seats](https://github.com/anuptiwari7033/DSA_practice/tree/master/0626-exchange-seats) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
