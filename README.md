@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/anuptiwari7033/DSA_practice/tree/master/0733-flood-fill) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/anuptiwari7033/DSA_practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/anuptiwari7033/DSA_practice/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/anuptiwari7033/DSA_practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Newton's Method
 |  |
 | ------- |
