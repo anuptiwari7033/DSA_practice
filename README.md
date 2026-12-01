@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/anuptiwari7033/DSA_practice/tree/master/0733-flood-fill) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anuptiwari7033/DSA_practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anuptiwari7033/DSA_practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/anuptiwari7033/DSA_practice/tree/master/1539-kth-missing-positive-number) |
 ## Dynamic Programming
 |  |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anuptiwari7033/DSA_practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/anuptiwari7033/DSA_practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/anuptiwari7033/DSA_practice/tree/master/1539-kth-missing-positive-number) |
 ## Newton's Method
 |  |
