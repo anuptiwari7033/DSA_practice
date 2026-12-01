@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anuptiwari7033/DSA_practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/anuptiwari7033/DSA_practice/tree/master/0046-permutations) |
+| [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0494-target-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0494-target-sum) |
 ## Backtracking
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anuptiwari7033/DSA_practice/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -134,11 +137,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/anuptiwari7033/DSA_practice/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/anuptiwari7033/DSA_practice/tree/master/0069-sqrtx) |
+| [0410-split-array-largest-sum](https://github.com/anuptiwari7033/DSA_practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/anuptiwari7033/DSA_practice/tree/master/0704-binary-search) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anuptiwari7033/DSA_practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Newton's Method
